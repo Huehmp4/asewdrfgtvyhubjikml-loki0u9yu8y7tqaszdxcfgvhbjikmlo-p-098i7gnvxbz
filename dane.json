@@ -1,0 +1,79 @@
+{
+    "firma": {
+        "kasa": 641,
+        "kebaby": 0,
+        "wodki": 0,
+        "czarni ludzie": 4,
+        "BEZSZCZOTKOWA SZLIFIERKA AKUMULATOROWA KĄTOWA KĄTÓWKA DIAX 2xAKU 3AH TARCZE": 1
+    },
+    "produkty": {
+        "pr1": {
+            "cp": 5,
+            "nazwa": "kebab"
+        },
+        "pr2": {
+            "cp": 10,
+            "nazwa": "maslo"
+        },
+        "pr3": {
+            "cp": 15,
+            "nazwa": "klawisz E"
+        },
+        "pr4": {
+            "cp": 20,
+            "nazwa": "literowka"
+        }
+    },
+    "next_id": 10,
+    "users": {
+        "1": {
+            "imie": "Bożydar",
+            "nazwisko": "zydowski",
+            "admin": true,
+            "haslo": 1234,
+            "need": 5
+        },
+        "2": {
+            "imie": "kebabini",
+            "nazwisko": "stefanowski",
+            "admin": false,
+            "haslo": 3245,
+            "need": 2
+        },
+        "5": {
+            "imie": "fdg",
+            "nazwisko": "dgh",
+            "admin": false,
+            "haslo": 4356,
+            "need": 1
+        },
+        "6": {
+            "imie": "placek",
+            "nazwisko": "lacek",
+            "admin": false,
+            "haslo": 12345,
+            "need": 3
+        },
+        "7": {
+            "imie": "dfh",
+            "nazwisko": "sdg",
+            "admin": false,
+            "haslo": 567,
+            "need": 4
+        },
+        "8": {
+            "imie": "zyd",
+            "nazwisko": "zydowski",
+            "admin": false,
+            "haslo": 271,
+            "need": 0
+        },
+        "9": {
+            "imie": "t",
+            "nazwisko": "t",
+            "admin": false,
+            "haslo": 1,
+            "need": 4
+        }
+    }
+}
